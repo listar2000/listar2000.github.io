@@ -27,7 +27,7 @@ nav_exclude: true
 <h2 class="home-h">research</h2>
 <dl class="areas">
   <dt>Training agents</dt>
-  <dd>Core contributor to <a href="https://github.com/rllm-org/rllm">rLLM</a>, an open-source framework for agentic RL; making reasoning models stop overthinking (<a href="https://arxiv.org/abs/2504.21370">ShorterBetter</a>).</dd>
+  <dd>Core contributor to <a href="https://github.com/rllm-org/rllm">rLLM</a>, an open-source framework for agentic RL; asynchronous RL for software engineering agents (<a href="https://arxiv.org/abs/2610.24914">Arctic-SWE</a>); making reasoning models stop overthinking (<a href="https://arxiv.org/abs/2504.21370">ShorterBetter</a>).</dd>
   <dt>Evaluating models</dt>
   <dd>Building <a href="https://www.prophetarena.co/">Prophet Arena</a>, which tests LLMs on forecasting real-world events; studying what <a href="https://www.arxiv.org/abs/2509.23488">benchmarks measure</a> and how <a href="https://arxiv.org/abs/2506.17871">alignment narrows</a> what models generate.</dd>
   <dt>Prediction-powered inference</dt>
@@ -39,6 +39,7 @@ nav_exclude: true
 
 <h2 class="home-h">news</h2>
 <ul class="news">
+  <li><span class="d">2026</span><span><a href="https://arxiv.org/abs/2610.24914">Arctic-SWE</a> accepted to <b>ICLR 2027</b>.</span></li>
   <li><span class="d">2026</span><span>LLM Probability Concentration accepted to <b>TMLR</b>.</span></li>
   <li><span class="d">2026</span><span>Empirical Bayes Rebiasing accepted to <b>NeurIPS 2026</b>.</span></li>
   <li><span class="d">2026</span><span>Bayesian symbolic regression paper accepted to <b>UAI 2026</b>.</span></li>
