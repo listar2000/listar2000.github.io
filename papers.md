@@ -7,6 +7,12 @@ weight: 2
 _(\* for equal contribution)_
 
 <p class="paper" markdown="1">
+    🛠️ *[<b>Arctic-SWE</b>: Revisiting the Long Horizon Agent Training by Modeling-System Codesign](https://arxiv.org/abs/2610.24914)*<br/>
+    *International Conference on Learning Representations* (**ICLR 2027**)<br/>
+    Boyi Liu\*, Yite Wang\*, X. Lian\*, F. Shu\*, **Sida Li**, F. Yan, M. Zhang, Yuxiong He, Zhewei Yao
+</p>
+
+<p class="paper" markdown="1">
     📊 *[Empirical Bayes Rebiasing]({{site.baseurl}}/assets/pdf/reb.pdf)*<br/>
     *Neural Information Processing Systems* (**NeurIPS 2026**)<br/>
     Wanyi Lin, **Sida Li**, Junmin Guan, Nikolaos Ignatiadis
